@@ -7,7 +7,7 @@
     android:layout_height="wrap_content"
     android:fitsSystemWindows="true"
     android:background="@color/white"
-    tools:context=".TeamActivity">
+    tools:context=".ui.game.TeamActivity">
 
     <!-- ImageView for displaying game image -->
 

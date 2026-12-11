@@ -16,15 +16,15 @@
         android:usesCleartextTraffic="true"
         tools:targetApi="31">
         <activity
-            android:name=".AddProposalActivity"
+            android:name=".ui.proposal.AddProposalActivity"
             android:exported="false"
             android:theme="@style/Theme.AppCompat.Light"/>
         <activity
-            android:name=".RegisterActivity"
+            android:name=".ui.auth.RegisterActivity"
             android:exported="false"
             android:theme="@style/Theme.AppCompat.Light" />
         <activity
-            android:name=".LoginActivity"
+            android:name=".ui.auth.LoginActivity"
             android:exported="true"
             android:label=""
             android:theme="@style/Theme.AppCompat.Light.NoActionBar">
@@ -35,36 +35,36 @@
             </intent-filter>
         </activity>
         <activity
-            android:name=".JoinProposalActivity"
+            android:name=".ui.proposal.JoinProposalActivity"
             android:exported="false"
             android:theme="@style/Theme.AppCompat.Light" />
 
         <activity
-            android:name=".TeamActivity"
+            android:name=".ui.game.TeamActivity"
             android:exported="false"
             android:theme="@style/Theme.AppCompat.Light" />
         <activity
-            android:name=".TeamDetail"
+            android:name=".ui.game.TeamDetailActivity"
             android:exported="false"
             android:theme="@style/Theme.AppCompat.Light" />
         <activity
-            android:name=".AchievementDetailActivity"
+            android:name=".ui.game.AchievementDetailActivity"
             android:exported="false"
             android:theme="@style/Theme.AppCompat.Light" />
         <activity
-            android:name=".ScheduleDetailActivity"
+            android:name=".ui.schedule.ScheduleDetailActivity"
             android:exported="true"
             android:theme="@style/Theme.AppCompat.Light" />
         <activity
-            android:name=".PlayActivity"
+            android:name=".ui.game.PlayActivity"
             android:exported="true"
             android:theme="@style/Theme.AppCompat.Light" />
         <activity
-            android:name=".InformationActivity"
+            android:name=".ui.game.InformationActivity"
             android:exported="true"
             android:theme="@style/Theme.AppCompat.Light" />
         <activity
-            android:name=".MenuActivity"
+            android:name=".ui.menu.MenuActivity"
             android:exported="true"
             android:theme="@style/Theme.AppCompat.Light" />
 
