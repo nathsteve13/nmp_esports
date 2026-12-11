@@ -15,6 +15,7 @@ import com.android.volley.toolbox.Volley
 import com.squareup.picasso.Picasso
 import com.ubaya.nmp_esports.R
 import com.ubaya.nmp_esports.adapter.TeamAdapter
+import com.ubaya.nmp_esports.data.Api
 import com.ubaya.nmp_esports.databinding.ActivityTeamBinding
 import com.ubaya.nmp_esports.model.Game
 import com.ubaya.nmp_esports.model.Team
@@ -63,7 +64,7 @@ class TeamActivity : AppCompatActivity() {
 
     @SuppressLint("NotifyDataSetChanged")
     private fun fetchTeams(gameId: Int) {
-        val url = "https://ubaya.xyz/native/160422124/get_teams.php?idgame=$gameId"
+        val url = "${Api.BASE_URL}get_teams.php?idgame=$gameId"
         val queue = Volley.newRequestQueue(this)
 
         val request = JsonObjectRequest(Request.Method.GET, url, null,

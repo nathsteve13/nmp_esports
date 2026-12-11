@@ -13,6 +13,7 @@ import com.android.volley.Response
 import com.android.volley.toolbox.JsonObjectRequest
 import com.android.volley.toolbox.Volley
 import com.ubaya.nmp_esports.R
+import com.ubaya.nmp_esports.data.Api
 import com.ubaya.nmp_esports.databinding.ActivityAddProposalBinding
 import com.ubaya.nmp_esports.model.Proposal
 import org.json.JSONArray
@@ -62,7 +63,7 @@ class AddProposalActivity : AppCompatActivity() {
     }
 
     private fun loadGames() {
-        val url = "https://ubaya.xyz/native/160422124/get_games.php"
+        val url = "${Api.BASE_URL}get_games.php"
         val requestQueue = Volley.newRequestQueue(this)
 
         val jsonObjectRequest = JsonObjectRequest(Request.Method.GET, url, null,
@@ -91,7 +92,7 @@ class AddProposalActivity : AppCompatActivity() {
     }
 
     private fun loadTeams(gameId: Int) {
-        val url = "https://ubaya.xyz/native/160422124/get_teams.php?idgame=$gameId"
+        val url = "${Api.BASE_URL}get_teams.php?idgame=$gameId"
         val requestQueue = Volley.newRequestQueue(this)
 
         val jsonObjectRequest = JsonObjectRequest(Request.Method.GET, url, null,
@@ -127,7 +128,7 @@ class AddProposalActivity : AppCompatActivity() {
             return
         }
 
-        val url = "https://ubaya.xyz/native/160422124/submit_proposal.php"
+        val url = "${Api.BASE_URL}submit_proposal.php"
         val params = JSONObject()
         params.put("idmember", userId)
         params.put("idgame", gameId)

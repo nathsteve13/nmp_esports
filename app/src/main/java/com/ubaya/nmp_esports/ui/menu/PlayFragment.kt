@@ -14,6 +14,7 @@ import com.android.volley.Response
 import com.android.volley.toolbox.JsonObjectRequest
 import com.android.volley.toolbox.Volley
 import com.ubaya.nmp_esports.adapter.GameAdapter
+import com.ubaya.nmp_esports.data.Api
 import com.ubaya.nmp_esports.databinding.FragmentPlayBinding
 import com.ubaya.nmp_esports.model.Game
 import org.json.JSONArray
@@ -43,7 +44,7 @@ class PlayFragment : Fragment() {
 
     @SuppressLint("NotifyDataSetChanged")
     private fun fetchGames() {
-        val url = "https://ubaya.xyz/native/160422124/get_games.php"
+        val url = "${Api.BASE_URL}get_games.php"
         val queue = Volley.newRequestQueue(requireContext())
 
         val request = JsonObjectRequest(Request.Method.GET, url, null,

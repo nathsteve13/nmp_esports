@@ -8,6 +8,7 @@ import com.android.volley.Request
 import com.android.volley.Response
 import com.android.volley.toolbox.StringRequest
 import com.android.volley.toolbox.Volley
+import com.ubaya.nmp_esports.data.Api
 import com.ubaya.nmp_esports.databinding.ActivityRegisterBinding
 import org.json.JSONObject
 
@@ -40,7 +41,7 @@ class RegisterActivity : AppCompatActivity() {
     }
 
     private fun registerAccount(firstName: String, lastName: String, username: String, password: String) {
-        val url = "https://ubaya.xyz/native/160422124/register.php"
+        val url = "${Api.BASE_URL}register.php"
         val queue = Volley.newRequestQueue(this)
 
         val stringRequest = object : StringRequest(

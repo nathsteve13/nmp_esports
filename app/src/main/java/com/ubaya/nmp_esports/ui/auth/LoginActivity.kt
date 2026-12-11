@@ -10,6 +10,7 @@ import com.android.volley.Request
 import com.android.volley.Response
 import com.android.volley.toolbox.StringRequest
 import com.android.volley.toolbox.Volley
+import com.ubaya.nmp_esports.data.Api
 import com.ubaya.nmp_esports.databinding.ActivityLoginBinding
 import com.ubaya.nmp_esports.ui.menu.MenuActivity
 import java.security.MessageDigest
@@ -43,7 +44,7 @@ class LoginActivity : AppCompatActivity() {
     }
 
     private fun login(username: String, password: String) {
-        val url = "https://ubaya.xyz/native/160422124/get_members.php"
+        val url = "${Api.BASE_URL}get_members.php"
         val queue = Volley.newRequestQueue(this)
 
         val stringRequest = object : StringRequest(

@@ -12,6 +12,7 @@ import com.android.volley.Response
 import com.android.volley.toolbox.JsonObjectRequest
 import com.android.volley.toolbox.Volley
 import com.ubaya.nmp_esports.adapter.DetailTeamAdapter
+import com.ubaya.nmp_esports.data.Api
 import com.ubaya.nmp_esports.databinding.ActivityTeamDetailBinding
 import com.ubaya.nmp_esports.model.Team
 import org.json.JSONArray
@@ -50,7 +51,7 @@ class TeamDetailActivity : AppCompatActivity() {
 
     @SuppressLint("NotifyDataSetChanged")
     private fun fetchTeamMembers(teamId: Int) {
-        val url = "https://ubaya.xyz/native/160422124/get_team_members.php?idteam=$teamId"
+        val url = "${Api.BASE_URL}get_team_members.php?idteam=$teamId"
         val queue = Volley.newRequestQueue(this)
 
         val request = JsonObjectRequest(Request.Method.GET, url, null,

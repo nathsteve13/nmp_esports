@@ -14,6 +14,7 @@ import com.android.volley.toolbox.JsonObjectRequest
 import com.android.volley.toolbox.Volley
 import com.squareup.picasso.Picasso
 import com.ubaya.nmp_esports.R
+import com.ubaya.nmp_esports.data.Api
 import com.ubaya.nmp_esports.databinding.ActivityAchievementDetailBinding
 import com.ubaya.nmp_esports.model.Achievement
 import com.ubaya.nmp_esports.model.Game
@@ -46,7 +47,7 @@ class AchievementDetailActivity : AppCompatActivity() {
     }
 
     private fun fetchAchievements(selectedGameId: Int) {
-        val url = "https://ubaya.xyz/native/160422124/get_achievements.php?idgame=$selectedGameId"
+        val url = "${Api.BASE_URL}get_achievements.php?idgame=$selectedGameId"
         val queue = Volley.newRequestQueue(this)
 
         val request = JsonObjectRequest(Request.Method.GET, url, null,

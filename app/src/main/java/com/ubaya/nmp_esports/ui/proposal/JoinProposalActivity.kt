@@ -13,6 +13,7 @@ import com.android.volley.Request
 import com.android.volley.toolbox.JsonObjectRequest
 import com.android.volley.toolbox.Volley
 import com.ubaya.nmp_esports.adapter.JoinProposalAdapter
+import com.ubaya.nmp_esports.data.Api
 import com.ubaya.nmp_esports.databinding.ActivityJoinProposalBinding
 import com.ubaya.nmp_esports.model.Proposal
 import com.ubaya.nmp_esports.ui.auth.LoginActivity
@@ -67,7 +68,7 @@ class JoinProposalActivity : AppCompatActivity() {
 
     @SuppressLint("NotifyDataSetChanged")
     private fun fetchJoinProposals(userId: Int) {
-        val url = "https://ubaya.xyz/native/160422124/get_proposal.php?idmember=$userId"
+        val url = "${Api.BASE_URL}get_proposal.php?idmember=$userId"
         val queue = Volley.newRequestQueue(this)
 
         val request = JsonObjectRequest(Request.Method.GET, url, null,

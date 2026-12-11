@@ -12,6 +12,7 @@ import com.android.volley.toolbox.JsonObjectRequest
 import com.android.volley.toolbox.Volley
 import com.squareup.picasso.Picasso
 import com.ubaya.nmp_esports.R
+import com.ubaya.nmp_esports.data.Api
 import com.ubaya.nmp_esports.databinding.ActivityScheduleDetailBinding
 import com.ubaya.nmp_esports.ui.menu.MenuActivity
 import org.json.JSONArray
@@ -72,7 +73,7 @@ class ScheduleDetailActivity : AppCompatActivity() {
 
     @SuppressLint("NotifyDataSetChanged")
     private fun fetchScheduleDetails(eventId: Int) {
-        val url = "https://ubaya.xyz/native/160422124/get_schedule_details.php?idevent=$eventId"
+        val url = "${Api.BASE_URL}get_schedule_details.php?idevent=$eventId"
         val queue = Volley.newRequestQueue(this)
 
         // Log untuk debugging URL

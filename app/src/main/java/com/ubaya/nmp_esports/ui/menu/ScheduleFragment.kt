@@ -15,6 +15,7 @@ import com.android.volley.Request
 import com.android.volley.toolbox.JsonObjectRequest
 import com.android.volley.toolbox.Volley
 import com.ubaya.nmp_esports.adapter.ScheduleAdapter
+import com.ubaya.nmp_esports.data.Api
 import com.ubaya.nmp_esports.databinding.FragmentHomeBinding
 import com.ubaya.nmp_esports.databinding.FragmentPlayBinding
 import com.ubaya.nmp_esports.databinding.FragmentScheduleBinding
@@ -57,7 +58,7 @@ class ScheduleFragment : Fragment() {
 
     @SuppressLint("NotifyDataSetChanged")
     private fun fetchGames() {
-        val url = "https://ubaya.xyz/native/160422124/get_schedules.php"
+        val url = "${Api.BASE_URL}get_schedules.php"
         val queue = Volley.newRequestQueue(requireContext())
 
         val request = JsonObjectRequest(
