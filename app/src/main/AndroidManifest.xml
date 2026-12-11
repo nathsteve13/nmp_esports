@@ -67,11 +67,6 @@
             android:name=".MenuActivity"
             android:exported="true"
             android:theme="@style/Theme.AppCompat.Light" />
-        <activity
-            android:name=".MainActivity"
-            android:exported="true"
-            android:label=""
-            android:theme="@style/Theme.Nmp_esports" />
 
         <meta-data
             android:name="preloaded_fonts"
